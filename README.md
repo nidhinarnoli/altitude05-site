@@ -1,5 +1,7 @@
 # Altitude 05 website + backend
 
+**Live site:** [https://altitude05.vercel.app/](https://altitude05.vercel.app/)
+
 The page (index.html) sends every brief to /api/send (api/send.js). That backend, for each brief:
 1. saves it as a row in your Supabase table "leads" (name, phone, email, location, budget, message, status)
 2. emails the team
